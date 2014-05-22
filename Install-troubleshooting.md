@@ -13,8 +13,9 @@ _2014 05/21 13:39:26  Error : Unable to load library for module: readwritesplit_
 
 _2014 05/21 13:39:26  Error : Unable to load Router module "readwritesplit"._
                               _Ensure that libreadwritesplit.so exists in one of the following directories :_
-_- /usr/local/sbin/MaxScale/modules
 
-_- /usr/local/sbin/MaxScale/lib
+- /usr/local/sbin/MaxScale/modules
+
+- /usr/local/sbin/MaxScale/lib
 
 ### Solution
