@@ -1,4 +1,4 @@
-### ## Description
+### Description
 
 The RPM installation produced these errors:
 
@@ -15,4 +15,4 @@ _2014 05/21 13:39:26  Error : Unable to load Router module "readwritesplit"._
                               _- /usr/local/sbin/MaxScale/modules_
                               _- /usr/local/sbin/MaxScale/lib:_
 
-### ## Solution
+### Solution
