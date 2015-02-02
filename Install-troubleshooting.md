@@ -1,3 +1,4 @@
+## ldconfig giving errors: is not a symbolic link
 ### Description
 
 The RPM installation produced these errors:
@@ -19,3 +20,22 @@ _\- /usr/local/sbin/MaxScale/modules_
 _\- /usr/local/sbin/MaxScale/lib_
 
 ### Solution
+
+## Access denied errors for user root!
+If you want to connect as root, you need to set enable_root_user=1 in the service declaration within your MaxScale.cnf.
+
+## Access denied for user@localhost
+If you have added your users with wildcard host in mysql, you may try the localhost_match_wildcard_host=1 option in the service declaration within your MaxScale.cnf. Also read the MaxScale documentation regarding permissions.
+
+## Access denied on databases/tables containing underscores
+there seems to be a bug for databases containing underscores. Connect as root and use "SHOW GRANTS FOR user".
+
+> GRANT SELECT ON `my\_database`.* TO 'user'@'%' <-- bad
+
+> GRANT SELECT ON `my_database`.* TO 'user'@'%' <-- good
+
+if you got a grant contianing a escaped underscore, you can just replace it with a unescaped one and execute it. if you have a lot of grants you want to update, you can use the pt-show-grants utility from percona toolkit like that:
+
+`pt-show-grants -pyourpw | grep '\_' | sed 's/\_/_/g' > fixedgrants.sql`
+
+after reviewing fixedgrants.sql, you can apply them.
