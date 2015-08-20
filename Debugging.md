@@ -19,7 +19,7 @@ Do as follows to find out what the actual functions are:
 
 1. Download from https://mariadb.com/my_portal/download/maxscale the package that exactly corresponds to your OS and _MaxScale_ versions.
 
-**NOTE** If you pick the wrong one, you will get a result, but it will not be correct.
+    **NOTE** If you pick the wrong one, you will get a result, but it will not be correct.
 
 2. Extract the files in the package.
 
