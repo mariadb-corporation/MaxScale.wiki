@@ -23,8 +23,8 @@ In order to figure out what the actual functions are, do as follows:
 
 3. Then, with _addr2line_, convert an address to a
 
-    ...
-    2015-07-07 07:57:00     /usr/local/mariadb-maxscale/bin/maxscale() [0x554a92]
+        ...
+        2015-07-07 07:57:00     /usr/local/mariadb-maxscale/bin/maxscale() [0x554a92]
     ...
 
     wikman@jwi-mariadb:bin $ addr2line -e maxscale 0x554a92
