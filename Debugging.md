@@ -1,6 +1,6 @@
 ## Mapping a stack trace to source code
 
-Typically a stack trace contains the function call stack, which allows you to easily see what was being executed when the stack trace was generated. But even if the stack trace contains only the _addresses_ of the functions, it is still possible to figure what the actual functions were.
+Typically a stack trace contains the function call stack, which allows you to easily see what was being executed when the stack trace was generated. But even if the stack trace contains only the _addresses_ of the functions, it is still possible to figure the actual functions.
 
 As an example, here is a stack trace showing only the addresses of the functions (and the modules were they reside):
 
@@ -15,7 +15,7 @@ As an example, here is a stack trace showing only the addresses of the functions
     2015-07-07 07:57:00     /lib64/libc.so.6(__libc_start_main+0xf5) [0x7f1056021af5]
     2015-07-07 07:57:00     /usr/local/mariadb-maxscale/bin/maxscale() [0x5418dd]
 
-Do as follows to find out what the actual functions are:
+Do as follows:
 
 1. Download from https://mariadb.com/my_portal/download/maxscale the package that exactly corresponds to your OS and _MaxScale_ versions.
 
