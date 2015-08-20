@@ -1,6 +1,6 @@
 ## Mapping a stack trace to source code
 
-Typically a stack trace contains the function call stack, which allows you to easily see what was being executed when the stack trace was generated. But even if the stack trace contains only the _addresses_ of the functions, it is still possible to figure the actual functions.
+Typically a stack trace contains the function call stack, which allows you to easily see what was being executed when the stack trace was generated. But even if the stack trace contains only the _addresses_ of the functions, it is still usually possible to figure the actual functions.
 
 As an example, here is a stack trace showing only the addresses of the functions (and the modules were they reside):
 
