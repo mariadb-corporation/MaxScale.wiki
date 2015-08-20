@@ -15,9 +15,11 @@ As an example, here is a stack trace showing only the addresses of the functions
     2015-07-07 07:57:00     /lib64/libc.so.6(__libc_start_main+0xf5) [0x7f1056021af5]
     2015-07-07 07:57:00     /usr/local/mariadb-maxscale/bin/maxscale() [0x5418dd]
 
-In order to figure out what the actual functions are, do as follows:
+Do as follows to find out what the actual functions are:
 
-1. Download from https://mariadb.com/my_portal/download/maxscale the package that exactly corresponds to your OS and _MaxScale_ versions. **NOTE** If you pick the wrong one, you will get a result, but it will not be correct.
+1. Download from https://mariadb.com/my_portal/download/maxscale the package that exactly corresponds to your OS and _MaxScale_ versions.
+
+**NOTE** If you pick the wrong one, you will get a result, but it will not be correct.
 
 2. Extract the files in the package.
 
@@ -27,7 +29,7 @@ In order to figure out what the actual functions are, do as follows:
         2015-07-07 07:57:00     /usr/local/mariadb-maxscale/bin/maxscale() [0x554a92]
         ...
 
-        wikman@jwi-mariadb:bin $ addr2line -e maxscale 0x554a92
+        wikman@jwi-mariadb:bin $ addr2line -e ./maxscale 0x554a92
         /home/ec2-user/workspace/server/core/session.c:663
 
     Note that if the address is from a shared library, you need to use the address is the parenthesis (note the one in square brackets).
@@ -47,5 +49,5 @@ In order to figure out what the actual functions are, do as follows:
         HEAD is now at c1b956a... Fixed a non-static variable causing multiple declarations when FAKE_CODE was defined
         wikman@jwi-mariadb:MaxScale  ((1.1.1))$
 
-5. Now you can check where exactly the execution was when the stack trace was generated.
+5. Now you can check what was being done when the stack trace was generated.
     
