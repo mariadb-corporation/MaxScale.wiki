@@ -25,10 +25,11 @@ In order to figure out what the actual functions are, do as follows:
 
         ...
         2015-07-07 07:57:00     /usr/local/mariadb-maxscale/bin/maxscale() [0x554a92]
-    ...
+        ...
 
-    wikman@jwi-mariadb:bin $ addr2line -e maxscale 0x554a92
-    /home/ec2-user/workspace/server/core/session.c:663
+        wikman@jwi-mariadb:bin $ addr2line -e maxscale 0x554a92
+        /home/ec2-user/workspace/server/core/session.c:663
 
+    Note that
 
 
