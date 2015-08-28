@@ -66,14 +66,13 @@ In general, these *must* be followed.
 
 In general, these *should* be followed.
 
-* Try to have a single-exit point in each function.
+* Try to have only a single exit-point in each function.
 
     **Rationale**: With multiple exit points it is very easy to overlook the release of some resource in one of those places.
 
    Reasonable exceptions to the single exit point rule are:
 
     * Checking of preconditions at the beginning of the function.
-
 
              int function(int a, int b)
              {
@@ -89,7 +88,6 @@ In general, these *should* be followed.
              }
 
     * Functions that are basically only big switches.
-
 
              char* toString(enum Color c)
              {
