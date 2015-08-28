@@ -78,10 +78,8 @@ In general, these *should* be followed.
            {
                if (a < 0)
                    return -1;
-
                if (b > 5)
                    return -1;
-
                int rv;
                ...
                return rv;
