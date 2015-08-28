@@ -16,6 +16,7 @@ In general, these *must* be followed.
 ### Indentation Style
 
 * Allman
+
      if (something)
      {
         do_this();
