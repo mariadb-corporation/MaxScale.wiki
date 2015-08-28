@@ -6,6 +6,16 @@ The purpose of a coding style and accompanying guidelines is to make the reading
 
 In general, these *must* be followed.
 
+### Consistency
+
+* Be consistent.
+
+    In a particular context, everything should style wise look the same.
+
+* In Rome do as the romans do.
+
+    If something is done in a particular way in some context, then follow that same way when doing modifications.
+
 ### General
 
 * Only spaces, no tabs.
