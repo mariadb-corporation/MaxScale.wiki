@@ -63,3 +63,5 @@ In general, these *should* be followed.
         if (a != b && !ready()) ...;
 
         if ((a != b) && !ready()) ...;
+
+    Rationale: There can never be any doubt about what the *intended* precedence is.
