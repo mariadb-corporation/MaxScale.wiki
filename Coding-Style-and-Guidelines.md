@@ -15,7 +15,7 @@ In general, these *must* be followed.
 
 ### Indentation Style
 
-* Allman
+* [Allman](https://en.wikipedia.org/wiki/Indent_style#Allman_style)
 
     The brace associated with a control statement is placed on the next line, indented to the same level as the control statement. Statements within the braces are indented to the next level.
 
@@ -27,6 +27,17 @@ In general, these *must* be followed.
         {
             do_that();
         } 
+
+### Punctuation
+
+* Keywords are following by a space.
+        if (something)
+           ...;
+
+        while (something)
+           ...;
+
+        
 
 ## Guidelines
 
