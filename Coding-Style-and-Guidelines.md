@@ -74,35 +74,35 @@ In general, these *should* be followed.
 
     * Checking of preconditions at the beginning of the function.
 
-        int function(int a, int b)
-        {
-            if (a < 0)
-                return -1;
+         int function(int a, int b)
+         {
+             if (a < 0)
+                 return -1;
 
-            if (b > 5)
-                return -1;
+             if (b > 5)
+                 return -1;
 
-            int rv;
-            ...
-            return rv;
-        }
+             int rv;
+             ...
+             return rv;
+         }
 
     * Functions that are basically only big switches.
 
-        char* toString(enum Color c)
-        {
-            switch (c)
-            {
-                case RED:
-                    return "RED";
+         char* toString(enum Color c)
+         {
+             switch (c)
+             {
+                 case RED:
+                     return "RED";
 
-                case GREEN:
-                    return "GREEN";
+                 case GREEN:
+                     return "GREEN";
 
-                default:
+                 default:
                     return "Unknown";
-            }
-        }
+             }
+         }
 
 * Try to keep the line length less than 80 characters.
 
