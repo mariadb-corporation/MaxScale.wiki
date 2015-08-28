@@ -6,10 +6,24 @@ The purpose of a coding style and accompanying guidelines is to make the reading
 
 In general, these *must* be followed.
 
+### General
+
 * Only spaces, no tabs.
-* Indentation 4 spaces.
+* Indentation depth 4 spaces.
 * No trailing white space.
 * Maximum line length 110 characters.
+
+### Indentation Style
+
+* Allman
+     if (something)
+     {
+        do_this();
+     }
+     else
+     {
+         do_that();
+     } 
 
 ## Guidelines
 
