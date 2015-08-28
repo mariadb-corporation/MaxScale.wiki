@@ -79,8 +79,10 @@ In general, these *should* be followed.
              {
                  if (a < 0)
                      return -1;
+             
                  if (b > 5)
                      return -1;
+             
                  int rv;
                  ...
                  return rv;
@@ -119,3 +121,5 @@ In general, these *should* be followed.
 * Try to keep the length of each function less than what fits in one screen full (roughly 60 lines).
 
     **Rationale**: That way it is possible with one glance to get a grasp of what the function does. If it's hard to keep within the limit it may be a sign that the function ought to be refactored.
+
+* Use vertical space (i.e. empty lines) to introduce paragraphs and sections.
