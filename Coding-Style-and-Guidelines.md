@@ -58,6 +58,10 @@ In general, these *must* be followed.
 
 In general, these *should* be followed.
 
+* Try to keep the line length less than 80 characters.
+
+    Rationale: In typography the optimal line length for readability is around 60 characters. With 5 levels of nesting of 4 spaces each, that gives 80 characters. If it is hard to stay within that limit, consider refactoring the function.
+
 * Use parenthesis to make the precedence explicit, even if precedence rules would not require it.
 
         if (a != b && !ready()) ...;
