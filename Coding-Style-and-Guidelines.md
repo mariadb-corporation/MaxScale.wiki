@@ -66,6 +66,44 @@ In general, these *must* be followed.
 
 In general, these *should* be followed.
 
+* Try to have a single-exit point in each function.
+
+    **Rationale**: With multiple exit points it is very easy to overlook the release of some resource in one of those places.
+
+   Reasonable exceptions to the single exit point rule are:
+
+    * Checking of preconditions at the beginning of the function.
+
+        int function(int a, int b)
+        {
+            if (a < 0)
+                return -1;
+
+            if (b > 5)
+                return -1;
+
+            int rv;
+            ...
+            return rv;
+        }
+
+    * Functions that are basically only big switches.
+
+        char* toString(enum Color c)
+        {
+            switch (c)
+            {
+                case RED:
+                    return "RED";
+
+                case GREEN:
+                    return "GREEN";
+
+                default:
+                    return "Unknown";
+            }
+        }
+
 * Try to keep the line length less than 80 characters.
 
     **Rationale**: In typography the optimal line length for readability is considered to be around 60 characters. With 5 levels of nesting of 4 spaces each, that gives 80 characters. If it is hard to stay within that limit, consider refactoring the function.
@@ -77,3 +115,7 @@ In general, these *should* be followed.
         if ((a != b) && !ready()) ...;
 
     **Rationale**: There can never be any doubt about what the *intended* precedence is.
+
+* Try to keep the length of each function less than what fits in one screen full (roughly 60 lines).
+
+    **Rationale**: That way it is possible with one glance to get a grasp of what the function does. If it's hard to keep within the limit it may be a sign that the function ought to be refactored.
