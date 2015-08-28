@@ -74,6 +74,7 @@ In general, these *should* be followed.
 
     * Checking of preconditions at the beginning of the function.
 
+
            int function(int a, int b)
            {
                if (a < 0)
@@ -86,6 +87,7 @@ In general, these *should* be followed.
            }
 
     * Functions that are basically only big switches.
+
 
            char* toString(enum Color c)
            {
