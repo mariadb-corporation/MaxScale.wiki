@@ -49,9 +49,17 @@ In general, these *must* be followed.
 
         x = a + b + c / d;
 
+        x = a ? b : c;
+
 * Comma is always followed by a space.
 
         x = someFunction(a, b, c + d);
+
+* Opening parenthesis and square bracket are not followed by a space, and closing parenthesis and square bracket are not preceded by a space.
+
+        int len = strlen(name);        
+
+        a = b[5];
         
 
 ## Guidelines
