@@ -17,6 +17,8 @@ In general, these *must* be followed.
 
 * Allman
 
+    The brace associated with a control statement is placed on the next line, indented to the same level as the control statement. Statements within the braces are indented to the next level.
+
         if (something)
         {
            do_this();
