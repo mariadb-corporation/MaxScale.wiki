@@ -91,20 +91,20 @@ In general, these *should* be followed.
     * Functions that are basically only big switches.
 
 
-           char* toString(enum Color c)
-           {
-               switch (c)
-               {
-                   case RED:
-                       return "RED";
-
-                   case GREEN:
-                     return "GREEN";
-
-                   default:
+             char* toString(enum Color c)
+             {
+                 switch (c)
+                 {
+                     case RED:
+                         return "RED";
+              
+                     case GREEN:
+                       return "GREEN";
+              
+                     default:
                       return "Unknown";
-               }
-           }
+                 }
+             }
 
 * Try to keep the line length less than 80 characters.
 
