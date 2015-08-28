@@ -30,15 +30,36 @@ In general, these *must* be followed.
 
 ### Punctuation
 
-* Keywords are following by a space.
+* Keywords are followed by a space.
+
         if (something)
            ...;
 
         while (something)
            ...;
 
+* Function name and opening parenthesis are not separated by a space.
+
+        someFunction();
+
+* Binary operators are always surrounded by spaces.
+
+        if (a != b)
+           ...;
+
+        x = a + b + c / d;
+
+* Comma is always followed by a space.
+
+        x = someFunction(a, b, c + d);
         
 
 ## Guidelines
 
 In general, these *should* be followed.
+
+* Use parenthesis to make the precedence explicit, even if precedence rules would not require it.
+
+        if (a != b && !ready()) ...;
+
+        if ((a != b) && !ready()) ...;
