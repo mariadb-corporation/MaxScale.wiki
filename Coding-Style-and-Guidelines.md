@@ -17,14 +17,14 @@ In general, these *must* be followed.
 
 * Allman
 
-      if (something)
-      {
-         do_this();
-      }
-      else
-      {
-          do_that();
-      } 
+        if (something)
+        {
+           do_this();
+        }
+        else
+        {
+            do_that();
+        } 
 
 ## Guidelines
 
