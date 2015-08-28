@@ -4,4 +4,9 @@ The purpose of a common coding style and guidelines is to make the reading and c
 
 ## Coding Style
 
+* Only spaces, no tabs.
+* Indentation 4 spaces.
+* No trailing white space.
+* Maximum line length 110 characters.
+
 ## Guidelines
