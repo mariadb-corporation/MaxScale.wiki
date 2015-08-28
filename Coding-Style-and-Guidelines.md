@@ -99,10 +99,10 @@ In general, these *should* be followed.
                          return "RED";
               
                      case GREEN:
-                       return "GREEN";
+                         return "GREEN";
               
                      default:
-                      return "Unknown";
+                         return "Unknown";
                  }
              }
 
@@ -123,3 +123,5 @@ In general, these *should* be followed.
     **Rationale**: That way it is possible with one glance to get a grasp of what the function does. If it's hard to keep within the limit it may be a sign that the function ought to be refactored.
 
 * Use vertical space (i.e. empty lines) to introduce paragraphs and sections.
+
+    **Rationale**: Makes the reading easier.
