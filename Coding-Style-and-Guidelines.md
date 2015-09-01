@@ -59,19 +59,19 @@ In general, these *must* be followed.
   Use one space around (on each side of) most binary and ternary operators,
   such as any of these:
 
-	=  +  -  <  >  *  /  %  |  &  ^  <=  >=  ==  !=  ?  :
+        =  +  -  <  >  *  /  %  |  &  ^  <=  >=  ==  !=  ?  :
 
   but no space after unary operators:
 
-	&  *  +  -  ~  !  sizeof  typeof  alignof  __attribute__  defined
+        &  *  +  -  ~  !  sizeof  typeof  alignof  __attribute__  defined
 
   no space before the postfix increment & decrement unary operators:
 
-	++  --
+        ++  --
 
   no space after the prefix increment & decrement unary operators:
 
-	++  --
+        ++  --
 
   and no space around the '.' and "->" structure member operators.  
 
