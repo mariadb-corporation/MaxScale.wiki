@@ -14,7 +14,7 @@ In general, these *must* be followed.
 
 * In Rome do as the romans do.
 
-    If something is done in a particular way in some context, then follow that same way when doing modifications.
+    If something is done in a particular way in some context, then follow that same way when doing modifications, even if it violates what is stated here. If you want to fix the style of a file, then do so in one separate change; not as part of other modifications.
 
 ### General
 
@@ -31,7 +31,7 @@ In general, these *must* be followed.
 
         if (something)
         {
-           do_this();
+            do_this();
         }
         else
         {
@@ -48,6 +48,8 @@ In general, these *must* be followed.
         while (something)
            ...;
 
+  Exceptions are sizeof, typeof and alignof.
+
 * Function name and opening parenthesis are not separated by a space.
 
         someFunction();
@@ -60,6 +62,12 @@ In general, these *must* be followed.
         x = a + b + c / d;
 
         x = a ? b : c;
+
+* No spaces around (inside) parenthesized expressions.
+
+  **NOT** like this:
+
+        x = someFunction( a, b );
 
 * Comma is always followed by a space.
 
