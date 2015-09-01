@@ -74,7 +74,7 @@ In general, these *must* be followed.
 
 ## Guidelines
 
-In general, these *should* be followed.
+In general, these should be followed unless there is a good reason not to.
 
 * Try to have only a single exit-point in each function.
 
