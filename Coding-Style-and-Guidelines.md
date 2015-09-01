@@ -75,12 +75,6 @@ In general, these *must* be followed.
 
   and no space around the '.' and "->" structure member operators.  
 
-* No spaces around (inside) parenthesized expressions.
-
-  **NOT** like this:
-
-        x = someFunction( a, b );
-
 * Comma is always followed by a space.
 
         x = someFunction(a, b, c + d);
