@@ -13,19 +13,19 @@ In case the crash is easily repeatable, please do as follows to obtain a core fi
 
 * Enable core files.
 
-        maxscale@host$ ulimit -c unlimited
-        maxscale@hosr$ ulimit -c
+        maxscale@host:/$ ulimit -c unlimited
+        maxscale@hosr:/$ ulimit -c
         unlimited
 
   If the last command does not produce _unlimited_ but _0_, you may need to enable core files in `/etc/security/limits.conf`
 
 * Move to a directory where _maxscale_ has write rights. Otherwise, the core file cannot be written.
 
-        maxscale@host$ cd /var/lib/maxscale
+        maxscale@host:/$ cd /var/lib/maxscale
 
 * Start _maxscale_ in the console.
 
-        maxscale@host$ /usr/bin/maxscale -d
+        maxscale@host:/var/lib/maxscale$ /usr/bin/maxscale -d
         Info : MaxScale will be run in the terminal process.
         Syslog logging is disabled.
         Configuration file : /etc/maxscale.cnf
