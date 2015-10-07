@@ -11,11 +11,32 @@ In case the crash is easily repeatable, please do as follows to obtain a core fi
 
   The user _maxscale_ does not have a login shell, which is why it must be specified explicitly.
 
-* Enable core file.
+* Enable core files.
 
         maxscale@host$ ulimit -c unlimited
         maxscale@hosr$ ulimit -c
         unlimited
 
   If the last command does not produce _unlimited_ but _0_, you may need to enable core files in `/etc/security/limits.conf`
-        
+
+* Move to a directory where _maxscale_ has write rights. Otherwise, the core file cannot be written.
+
+        maxscale@host$ cd /var/lib/maxscale
+
+* Start _maxscale_ in the console.
+
+        maxscale@host$ /usr/bin/maxscale -d
+        Info : MaxScale will be run in the terminal process.
+        Syslog logging is disabled.
+        Configuration file : /etc/maxscale.cnf
+        ...
+
+* Do whatever is needed to make _maxscale_ crash.
+
+        MaxScale 1.2.1 received fatal signal 11
+
+
+        Writing core dump
+        Segmentation fault (core dumped)
+
+* Attach the core file to a bug report.
