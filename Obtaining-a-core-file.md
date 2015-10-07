@@ -2,7 +2,7 @@ In case of a crash, a core file may make it easier for us to investigate the iss
 
 In case the crash is easily repeatable, please do as follows to obtain a core file that can be attached to a bug-report (https://mariadb.atlassian.net/projects/MXS).
 
-Turn yourself into the user _maxscale_
+* Turn yourself into the user _maxscale_
 
         user@host$ sudo su - maxscale -s /bin/bash
 
