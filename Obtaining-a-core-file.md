@@ -17,7 +17,7 @@ In case the crash is easily repeatable, please do as follows to obtain a core fi
         maxscale@hosr:/$ ulimit -c
         unlimited
 
-  If the last command does not produce _unlimited_ but _0_, you may need to enable core files in `/etc/security/limits.conf`
+  If the last command does not produce _unlimited_ but _0_, you may need to change the core soft and/or hard limit in `/etc/security/limits.conf`
 
 * Move to a directory where _maxscale_ has write rights. Otherwise, the core file cannot be written.
 
