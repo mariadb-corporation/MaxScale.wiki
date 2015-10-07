@@ -5,4 +5,17 @@ In case the crash is easily repeatable, please do as follows to obtain a core fi
 * Turn yourself into the user _maxscale_
 
         user@host$ sudo su - maxscale -s /bin/bash
+        [sudo] password for user: 
+        No directory, logging in with HOME=/
+        maxscale@host:/$
 
+  The user _maxscale_ does not have a login shell, which is why it must be specified explicitly.
+
+* Enable core file.
+
+        maxscale@host$ ulimit -c unlimited
+        maxscale@hosr$ ulimit -c
+        unlimited
+
+  Blah
+        
