@@ -17,5 +17,5 @@ In case the crash is easily repeatable, please do as follows to obtain a core fi
         maxscale@hosr$ ulimit -c
         unlimited
 
-  Blah
+  If the last command does not produce _unlimited_ but _0_, you may need to enable core files in `/etc/security/limits.conf`
         
