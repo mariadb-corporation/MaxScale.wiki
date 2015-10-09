@@ -14,7 +14,7 @@ In general, these *must* be followed.
 
 * In Rome do as the romans do.
 
-    If something is done in a particular way in some context, then follow that same way when doing modifications, even if it violates what is stated here. If you want to fix the style of a file, then do so in one separate change; not as part of other modifications.
+    If something is done in a particular way in some context, then follow that same way when doing modifications, even if it violates what is stated here. If you want to fix the style of a file, then _do so in one separate change_; not as part of other modifications.
 
 ### General
 
