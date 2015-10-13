@@ -41,12 +41,16 @@ The purpose of a coding style and accompanying guidelines is to make the reading
 * Keywords are followed by a space.
 
         if (something)
+        {
            ...;
+        }
 
         while (something)
+        {
            ...;
+        }
 
-  Exceptions are sizeof, typeof and alignof.
+  Exceptions are _sizeof_, _typeof_ and _alignof_.
 
 * Function name and opening parenthesis are not separated by a space.
 
