@@ -103,7 +103,7 @@ The points here are meant to be followed.
 
     Underscores,
 
-        void a_function_name();
+        void server_set_status(SERVER *, int);
 
     with the exception of names of function pointers in plugin interfaces
 
@@ -111,6 +111,8 @@ The points here are meant to be followed.
 	    FILTER *(*createInstance)(char **options, FILTER_PARAMETER **);
             ...
         } FILTER_OBJECT;
+
+    that are _camelCase_.
         
 
 ## Guidelines
