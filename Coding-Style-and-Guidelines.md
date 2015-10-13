@@ -110,7 +110,7 @@ The purpose of a coding style and accompanying guidelines is to make the reading
     with the exception of names of function pointers in plugin interfaces
 
         typedef struct filter_object {
-	    FILTER *(*createInstance)(char **options, FILTER_PARAMETER **);
+	        FILTER *(*createInstance)(char **options, FILTER_PARAMETER **);
             ...
         } FILTER_OBJECT;
 
