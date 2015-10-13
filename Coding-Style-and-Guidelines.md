@@ -50,7 +50,7 @@ The purpose of a coding style and accompanying guidelines is to make the reading
 
 * Function name and opening parenthesis are not separated by a space.
 
-        someFunction();
+        some_function();
 
 * Operators
 
@@ -99,7 +99,7 @@ The purpose of a coding style and accompanying guidelines is to make the reading
 
 * functions
 
-    Underscores,
+    Small caps and words separated by underscores
 
         void server_set_status(SERVER *, int);
 
