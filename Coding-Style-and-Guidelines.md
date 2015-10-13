@@ -25,7 +25,7 @@ The purpose of a coding style and accompanying guidelines is to make the reading
 
 * [Allman](https://en.wikipedia.org/wiki/Indent_style#Allman_style)
 
-    The brace associated with a control statement is placed on the next line, indented to the same level as the control statement. Statements within the braces are indented to the next level.
+    Braces are always used and the brace associated with a control statement is placed on the next line, indented to the same level as the control statement. Statements within the braces are indented to the next level.
 
         if (something)
         {
