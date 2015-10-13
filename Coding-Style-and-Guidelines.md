@@ -4,8 +4,6 @@ The purpose of a coding style and accompanying guidelines is to make the reading
 
 ## Coding Style
 
-In general, these *must* be followed.
-
 ### Consistency
 
 * Be consistent.
@@ -87,8 +85,6 @@ In general, these *must* be followed.
         
 
 ## Guidelines
-
-In general, these should be followed unless there is a good reason not to.
 
 * Try to have only a single exit-point in each function.
 
