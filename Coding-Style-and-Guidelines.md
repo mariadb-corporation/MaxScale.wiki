@@ -83,6 +83,33 @@ The purpose of a coding style and accompanying guidelines is to make the reading
 
         a = b[5];
         
+### Naming
+
+* enums
+
+        enum gwbuf_type { ... };
+        typedef enum { ... } gwbuf_type_t;
+        typedef enum gwbuf_type { ... } gwbuf_type_t;
+
+* structs
+
+        struct gw_protocol { ... };
+        typedef struct { ... } GW_PROTOCOL;
+        typedef struct gw_protocol { ... } GW_PROTOCOL;
+
+* functions
+
+    Underscores,
+
+        void a_function_name();
+
+    with the exception of names of function pointers in plugin interfaces
+
+        typedef struct filter_object {
+	    FILTER *(*createInstance)(char **options, FILTER_PARAMETER **);
+            ...
+        } FILTER_OBJECT;
+        
 
 ## Guidelines
 
