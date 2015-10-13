@@ -4,8 +4,6 @@ The purpose of a coding style and accompanying guidelines is to make the reading
 
 ## Coding Style
 
-The points here are meant to be followed.
-
 ### Consistency
 
 * Be consistent.
