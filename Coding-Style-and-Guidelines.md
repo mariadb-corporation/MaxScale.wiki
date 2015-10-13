@@ -75,7 +75,7 @@ The purpose of a coding style and accompanying guidelines is to make the reading
 
 * Comma is always followed by a space.
 
-        x = someFunction(a, b, c + d);
+        x = some_function(a, b, c + d);
 
 * Opening parenthesis and square bracket are not followed by a space, and closing parenthesis and square bracket are not preceded by a space.
 
