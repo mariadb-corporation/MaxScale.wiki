@@ -41,3 +41,15 @@ If you have a lot of grants you want to update, you can use the pt-show-grants u
 `pt-show-grants -pyourpw | grep '\_' | sed 's/\_/_/g' > fixedgrants.sql`
 
 after reviewing fixedgrants.sql, you can apply them.
+
+## Error 23: Too many open files
+
+This is a common error when system limits for open files is too low. The fix to this is to increase the limits.
+
+### SysV
+
+Edit the values in `/etc/security/limits.conf`.
+
+### Systemd
+
+Add `LimitNOFILE=<number of files>` under the `[Service]` section in `/usr/lib/systemd/system/maxscale.service`
