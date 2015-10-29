@@ -24,7 +24,9 @@ Please refer to the [documentation](https://github.com/mariadb-corporation/MaxSc
 
 ## Communication
 
-Bugs can be reported in the MariaDB Corporation bugs database https://mariadb.atlassian.net/projects/MXS/issues
+There is a Maxscale Google Group that can be used to discuss ideas and issues and to communicate with the MaxScale community.
+
+Send email to maxscale@googlegroups.com or use the forum interface
 
 ## Bugs
 
