@@ -10,8 +10,6 @@ MaxScale is implemented in C and makes extensive use of the asynchronous I/O cap
 
 The protocols are implemented as external shared object modules which can be loaded at runtime. The code that routes the queries to the database servers is also loaded as external shared objects and are referred to as routing modules.
 
-An Google Group exists for MaxScale that can be used to discuss ideas, issues and communicate with the MaxScale community. Send email to maxscale@googlegroups.com or use the forum interface
-
 Bugs can be reported in the MariaDB Corporation bugs database https://mariadb.atlassian.net/projects/MXS/issues
 
 ## Downloading
@@ -23,6 +21,14 @@ Pre-built packages can be downloaded [here](https://mariadb.com/resources/downlo
 Please refer to the [documentation](https://github.com/mariadb-corporation/MaxScale/blob/master/Documentation/Documentation-Contents.md). 
 
 **NOTE** The documentation is versioned, so please ensure that you are looking at the right version. The branch `master` is usually fine if you have downloaded the most recent version of Maxscale.
+
+## Communication
+
+Bugs can be reported in the MariaDB Corporation bugs database https://mariadb.atlassian.net/projects/MXS/issues
+
+## Bugs
+
+Bugs can be reported in the MariaDB Corporation bugs database https://mariadb.atlassian.net/projects/MXS/issues
 
 ## Branches and Tags
 
