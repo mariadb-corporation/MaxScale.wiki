@@ -2,7 +2,7 @@
 
 ### Prerequisites
 
-Basically, in order for us to be able to accept a contribution, it either needs to be licensed under [BSD-new](http://en.wikipedia.org/wiki/BSD_licenses) or you need to sign a _contributor agreement._ However, the latter is not ready yet, so for the time being _BSD-new_ is the only alternative.
+Basically, in order for us to be able to accept a contribution, it either needs to be licensed under [BSD-new](http://en.wikipedia.org/wiki/BSD_licenses) or upon request we can also provide you with a _contributor agreement_ for you to sign.
 
 When you do a pull request you should get the following comment about contributing code to MaxScale:
 > Similar to other open source projects, the MariaDB Corporation needs to have shared ownership of all code that is included in MaxScale. The easiest way to achieve this is by submitting your code under the BSD-new license.
