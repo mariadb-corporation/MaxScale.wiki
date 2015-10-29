@@ -17,20 +17,20 @@ Bugs can be reported in the MariaDB Corporation bugs database https://mariadb.at
 ## Branches and Tags
 
 * Each release is tagged with a tag like _X.Y.Z_.
-* The branch `master` points to the latest release. *No* development takes place in that branch.
+* The branch `master` points to the latest release. **No** development takes place in that branch.
 * All new development takes place in the branch `develop`.
 
 ## Using and Configuring Maxscale
 
 Please refer to the [documentation](https://github.com/mariadb-corporation/MaxScale/blob/master/Documentation/Documentation-Contents.md). 
 
-*NOTE* The documentation is versioned, so please ensure that you are looking at the right version. The branch `master` is usually fine if you have downloaded the most recent version of Maxscale.
+**NOTE** The documentation is versioned, so please ensure that you are looking at the right version. The branch `master` is usually fine if you have downloaded the most recent version of Maxscale.
 
 ## Building MaxScale
+
 Please refer to [Building MaxScale from Source Code](https://github.com/mariadb-corporation/MaxScale/blob/master/Documentation/Getting-Started/Building-MaxScale-from-Source-Code.md).
 
-## Branches
-The `master` branch always points to the last stable release of MaxScale. Only things that are updated in it between releases is the documentation. Active development is done on the `develop` branch. If you're looking to build MaxScale for use, you should use the `master` branch. If you plan to develop MaxScale, you should use the `develop` branch.
+## Contributing
 
-## Pull Requests
+Please refer to 
 If you find something that can be improved upon, you can do a pull request from your own MaxScale fork to the MaxScale repository. Before doing a pull request, make sure the change has not already been done on the `develop` branch. This is why pull requests are only accepted on the `develop` branch since that's where the active development is done.
