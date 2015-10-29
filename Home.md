@@ -14,6 +14,10 @@ An Google Group exists for MaxScale that can be used to discuss ideas, issues an
 
 Bugs can be reported in the MariaDB Corporation bugs database https://mariadb.atlassian.net/projects/MXS/issues
 
+## Downloading
+
+Pre-built packages can be downloaded [here](https://mariadb.com/resources/downloads).
+
 ## Branches and Tags
 
 * Each release is tagged with a tag like _X.Y.Z_.
@@ -32,5 +36,4 @@ Please refer to [Building MaxScale from Source Code](https://github.com/mariadb-
 
 ## Contributing
 
-Please refer to 
-If you find something that can be improved upon, you can do a pull request from your own MaxScale fork to the MaxScale repository. Before doing a pull request, make sure the change has not already been done on the `develop` branch. This is why pull requests are only accepted on the `develop` branch since that's where the active development is done.
+Please refer to [Contributing](https://github.com/mariadb-corporation/MaxScale/wiki/Contributing).
