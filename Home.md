@@ -8,10 +8,6 @@ MaxScale is designed to provide load balancing and high availability functionali
 
 MaxScale is implemented in C and makes extensive use of the asynchronous I/O capabilities of the Linux operating system. The epoll system is used to provide the event driven framework for the input and output via sockets.
 
-The protocols are implemented as external shared object modules which can be loaded at runtime. The code that routes the queries to the database servers is also loaded as external shared objects and are referred to as routing modules.
-
-Bugs can be reported in the MariaDB Corporation bugs database https://mariadb.atlassian.net/projects/MXS/issues
-
 ## Downloading
 
 Pre-built packages can be downloaded [here](https://mariadb.com/resources/downloads).
