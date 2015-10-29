@@ -1,7 +1,5 @@
 The purpose of a coding style and accompanying guidelines is to make the reading and comprehension of the code easier. Reading prose would also be much harder, should the punctuation rules differ from chapter and paragraph to the next.
 
-**NOTE** As long as this line is here, this is not approved and still under work.
-
 ## Coding Style
 
 ### Consistency
