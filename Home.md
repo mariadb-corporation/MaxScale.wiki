@@ -18,17 +18,17 @@ Bugs can be reported in the MariaDB Corporation bugs database https://mariadb.at
 
 Pre-built packages can be downloaded [here](https://mariadb.com/resources/downloads).
 
-## Branches and Tags
-
-* Each release is tagged with a tag like _X.Y.Z_.
-* The branch `master` points to the latest release. **No** development takes place in that branch.
-* All new development takes place in the branch `develop`.
-
 ## Using and Configuring Maxscale
 
 Please refer to the [documentation](https://github.com/mariadb-corporation/MaxScale/blob/master/Documentation/Documentation-Contents.md). 
 
 **NOTE** The documentation is versioned, so please ensure that you are looking at the right version. The branch `master` is usually fine if you have downloaded the most recent version of Maxscale.
+
+## Branches and Tags
+
+* Each release is tagged with a tag like _X.Y.Z_.
+* The branch `master` points to the latest release. **No** development takes place in that branch.
+* All new development takes place in the branch `develop`.
 
 ## Building MaxScale
 
