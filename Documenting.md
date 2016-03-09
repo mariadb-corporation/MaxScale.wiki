@@ -7,3 +7,15 @@
 * At release time, the _Documentation_ directory in [MaxScale](https://github.com/mariadb-corporation/MaxScale) is pushed using `git subtree` to [MaxScale-Documentation](https://github.com/mariadb-corporation/MaxScale-Documentation).
 * Between releases, in case there is an urgent need to make a correction to the documentation, [MaxScale-Documentation](https://github.com/mariadb-corporation/MaxScale-Documentation) is updated directly. Subsequently, the _Documentation_ directory of the _develop_ branch in [MaxScale](https://github.com/mariadb-corporation/MaxScale) is updated using `git subtree pull`.
 * Whenever [MaxScale-Documentation](https://github.com/mariadb-corporation/MaxScale-Documentation) is updated, the _Knowledge Base_ content must be pulled anew.
+
+## During Development
+
+The documentation in the _Documentation_ directory is updated just as if it would be a a regular directory in the repository (which it indeed actually is).
+
+Typically the documentation modifications are done in the same commit where the corresponding source code modifications are made.
+
+## At Release Time
+
+When a release has been frozen and the the tag has been created in the _MaxScale_ repository, the _Documentation_ subtree should be pushed to the _MaxScale-Documentation_ repository, to a branch whose name corresponds to the tag.
+
+For instance, suppose release 1.4.0 is being released. In the _MaxScale_ repository, the final adjustments have taken place in the _release-1.4.0_ branch. When all is finalized, the tag _1.4.0_ is created. At that point, the _Documentation_ directory is pushed as follows:
