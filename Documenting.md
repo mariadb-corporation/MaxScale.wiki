@@ -1,4 +1,4 @@
-# Documenting MaxScale
+## Documenting MaxScale
 
 **Summary**
 * The official MaxScale documentation resides in the MariaDB [Knowledge Base](https://mariadb.com/kb/en/mariadb-enterprise/mariadb-maxscale/).
@@ -14,7 +14,7 @@ The documentation in the _Documentation_ directory is updated just as if it woul
 
 Typically the documentation modifications are done in the same commit where the corresponding source code modifications are made.
 
-## At Release Time
+### At Release Time
 
 When a release has been frozen and the the tag has been created in the _MaxScale_ repository, the _Documentation_ subtree should be pushed to the _MaxScale-Documentation_ repository, to a branch whose name corresponds to the tag.
 
@@ -28,7 +28,7 @@ At this point, the maintainer of the MariaDB _Knowledge Base_ should be asked to
 
 **NOTE**: No tag is created in the _MaxScale-Documentation_ repository.
 
-## Between Releases
+### Between Releases
 
 If a mistake that needs to be corrected is noticed in the documentation, that correction is now done directly in the _MaxScale-Documentation_ repository.
 
@@ -46,7 +46,7 @@ The changes made in _MaxScale-Documentation_ should now be pulled to the develop
     $ git checkout develop
     $ git subtree pull -P Documentation git@github.com:mariadb-corporation/MaxScale-Documentation.git release-1.4.0
 
-## Why a Tag in _MaxScale_ and a Branch in _MaxScale-Documentation_
+### Why a Tag in _MaxScale_ and a Branch in _MaxScale-Documentation_
 
 When a release has been made, the source is frozen and can no longer be changed (without another release). Consequently, the source of a release in the _MaxScale_ repository is marked with a tag (which can be moved, but we do **not** do that).
 
