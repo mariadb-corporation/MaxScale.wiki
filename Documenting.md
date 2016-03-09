@@ -39,7 +39,7 @@ If a mistake that needs to be corrected is noticed in the documentation, that co
     $ # Edit and fix the mistake.
     $ git push origin release-1.4.0
 
-At this point, the maintainer of the MariaDB _Knowledge Base_ should be asked to update the _Knowledge Base_ MaxScale documentation from the same branch he used when the documentation was updated in conjunction with the previous release.
+At this point, the maintainer of the MariaDB _Knowledge Base_ should be asked to update the _Knowledge Base_ MaxScale documentation using the same branch he previously used, that is, _release-1.4.0_. 
 
 The changes made in _MaxScale-Documentation_ should now be pulled to the development branch in the _MaxScale_ repository. That ensures that the corrections are included in the documentation of the next release of MaxScale.
 
