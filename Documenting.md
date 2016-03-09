@@ -24,6 +24,24 @@ For instance, suppose release 1.4.0 is being released. In the _MaxScale_ reposit
     $ git checkout 1.4.0
     $ git subtree push -P Documentation git@github.com:mariadb-corporation/MaxScale-Documentation.git release-1.4.0
 
+At this point, the maintainer of the MariaDB _Knowledge Base_ should be asked to update the _Knowledge Base_ MaxScale documentation from `git@github.com:mariadb-corporation/MaxScale-Documentation.git` using the branch _release-1.4.0_.
+
 **NOTE**: No tag is created in the _MaxScale-Documentation_ repository.
 
-At this point, the maintainer of the MariaDB _Knowledge Base_ should be asked to update the _Knowledge Base_ MaxScale documentation from `git@github.com:mariadb-corporation/MaxScale-Documentation.git` using the branch _release-1.4.0_.
+## Between Releases
+
+If a mistake that needs to be corrected is noticed in the documentation, that correction is now done directly in the _MaxScale-Documentation_ repository.
+
+    $ git clone git@github.com:mariadb-corporation/MaxScale-Documentation.git
+    $ cd MaxScale-Documentation
+    $ git checkout release-1.4.0
+    $ # Edit and fix the mistake.
+    $ git push origin release-1.4.0
+
+At this point, the maintainer of the MariaDB _Knowledge Base_ should be asked to update the _Knowledge Base_ MaxScale documentation from the same branch he used when the documentation was updated in conjunction with a release.
+
+The changes made in _MaxScale-Documentation_ should now be pulled to the development branch in the _MaxScale_ repository.
+
+    $ cd MaxScale
+    $ git checkout develop
+    $ git subtree pull -P Documentation git@github.com:mariadb-corporation/MaxScale-Documentation.git release-1.4.0
