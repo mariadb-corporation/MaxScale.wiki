@@ -50,4 +50,6 @@ The changes made in _MaxScale-Documentation_ should now be pulled to the develop
 
 When a release has been made, the source is frozen and can no longer be changed (without another release). Consequently, the source of a release in the _MaxScale_ repository is marked with a tag (which can be moved, but we do **not** do that).
 
-However, the documentation of a release can change after it has been released - explanations can be clarified and mistakes be corrected - and consequently the documentation of a release is identified with a branch; the tip of the release specific branch identifies the most up to date documentation. If a tag were used, it would either have to be moved after each correction or then a new tag would have to be created for each correction, which would increase the maintenance burden (also at the _Knowledge Base_ side), for no good reason.
+However, the documentation of a release can change after it has been released - explanations can be clarified and mistakes be corrected - and consequently the documentation of a release is identified with a branch; the tip of the release specific branch identifies the most up to date documentation.
+
+If a tag were used, it would either have to be moved after each correction or then a new tag would have to be created for each correction, which would increase the maintenance burden (also at the _Knowledge Base_ side), for no good reason.
