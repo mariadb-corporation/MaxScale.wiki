@@ -8,7 +8,7 @@
 * Between releases, in case there is an urgent need to make a correction to the documentation, [MaxScale-Documentation](https://github.com/mariadb-corporation/MaxScale-Documentation) is updated directly. Subsequently, the _Documentation_ directory of the _develop_ branch in [MaxScale](https://github.com/mariadb-corporation/MaxScale) is updated using `git subtree pull`.
 * Whenever [MaxScale-Documentation](https://github.com/mariadb-corporation/MaxScale-Documentation) is updated, the _Knowledge Base_ content must be pulled anew.
 
-## During Development
+### During Development
 
 The documentation in the _Documentation_ directory is updated just as if it would be a a regular directory in the repository (which it indeed actually is).
 
