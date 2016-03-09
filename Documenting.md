@@ -19,3 +19,7 @@ Typically the documentation modifications are done in the same commit where the 
 When a release has been frozen and the the tag has been created in the _MaxScale_ repository, the _Documentation_ subtree should be pushed to the _MaxScale-Documentation_ repository, to a branch whose name corresponds to the tag.
 
 For instance, suppose release 1.4.0 is being released. In the _MaxScale_ repository, the final adjustments have taken place in the _release-1.4.0_ branch. When all is finalized, the tag _1.4.0_ is created. At that point, the _Documentation_ directory is pushed as follows:
+
+    $ cd MaxScale
+    $ git checkout 1.4.0
+    $ git subtree push -P Documentation git@github.com:mariadb-corporation/MaxScale-Documentation.git release-1.4.0
