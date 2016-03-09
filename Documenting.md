@@ -45,7 +45,8 @@ The changes made in _MaxScale-Documentation_ should now be pulled to the develop
 
     $ cd MaxScale
     $ git checkout develop
-    $ git subtree pull -P Documentation git@github.com:mariadb-corporation/MaxScale-Documentation.git release-1.4.0
+    $ git subtree pull -P Documentation \
+    git@github.com:mariadb-corporation/MaxScale-Documentation.git release-1.4.0
 
 ### Why a Tag in _MaxScale_ and a Branch in _MaxScale-Documentation_
 
