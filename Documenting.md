@@ -23,3 +23,7 @@ For instance, suppose release 1.4.0 is being released. In the _MaxScale_ reposit
     $ cd MaxScale
     $ git checkout 1.4.0
     $ git subtree push -P Documentation git@github.com:mariadb-corporation/MaxScale-Documentation.git release-1.4.0
+
+**NOTE**: No tag is created in the _MaxScale-Documentation_ repository.
+
+At this point, the maintainer of the MariaDB _Knowledge Base_ should be asked to update the _Knowledge Base_ MaxScale documentation from `git@github.com:mariadb-corporation/MaxScale-Documentation.git` using the branch _release-1.4.0_.
