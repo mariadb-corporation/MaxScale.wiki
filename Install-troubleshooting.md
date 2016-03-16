@@ -19,8 +19,22 @@ _\- /usr/local/sbin/MaxScale/modules_
 
 _\- /usr/local/sbin/MaxScale/lib_
 
-### Solution
+# Authentication errors
 
+For all authentication erros, executing the following query will show what MaxScale sees and could help you understand if some grants are missing.
+
+```
+SELECT
+    user.user AS user,
+    user.host AS host,
+    user.password AS password,
+    concat(user.user,user.host,user.password,user.Select_priv,IFNULL(db,'')) AS userdata,
+    user.Select_priv AS anydb,
+    db.db AS db
+    FROM mysql.user LEFT JOIN mysql.db
+    ON user.user=db.user AND user.host=db.host
+    WHERE user.user IS NOT NULL;
+```
 ## Access denied errors for user root!
 If you want to connect as root, you need to set enable_root_user=1 in the service declaration within your MaxScale.cnf.
 
