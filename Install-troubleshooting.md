@@ -55,6 +55,8 @@ SELECT DISTINCT
     WHERE user.user IS NOT NULL AND user.user <> ''"
 ```
 
+IF you are suspecting some users are lacking permissions, execute `SHOW GRANTS FOR user@IP` and check that the right grants are given.
+
 ## Access denied errors for user root!
 If you want to connect as root, you need to set enable_root_user=1 in the service declaration within your MaxScale.cnf.
 
