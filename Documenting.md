@@ -18,16 +18,26 @@ Typically the documentation modifications are done in the same commit where the 
 
 When a release has been frozen and the the tag has been created in the _MaxScale_ repository, the _Documentation_ subtree should be pushed to the _MaxScale-Documentation_ repository, to a branch whose name corresponds to the tag.
 
-For instance, suppose release 1.4.0 is being released. In the _MaxScale_ repository, the final adjustments have taken place in the _release-1.4.0_ branch. When all is finalized, the tag _1.4.0_ is created. At that point, the _Documentation_ directory is pushed as follows:
+For instance, suppose release 1.X.Y is being released. In the _MaxScale_ repository, the final adjustments have taken place in the _release-1.X.Y_ branch. When all is finalized, the tag _1.X.Y_ is created. At that point, the _Documentation_ directory is pushed as follows:
 
     $ cd MaxScale
-    $ git checkout 1.4.0
+    $ git checkout 1.X.Y
     $ git subtree push -P Documentation\
-    git@github.com:mariadb-corporation/MaxScale-Documentation.git release-1.4.0
+    git@github.com:mariadb-corporation/MaxScale-Documentation.git release-1.X.Y
 
-At this point, the maintainer of the MariaDB _Knowledge Base_ should be asked to update the _Knowledge Base_ MaxScale documentation from `git@github.com:mariadb-corporation/MaxScale-Documentation.git` using the branch _release-1.4.0_.
+Then move to the _MaxScale-Documentation_ repository and create the corresponding tag.
 
-**NOTE**: No tag is created in the _MaxScale-Documentation_ repository.
+    $ cd MaxScale-Documentation
+    $ git fetch
+    $ git checkout release-1.X.Y
+    $ git tag -a 1.X.Y
+    $ git push --tags
+
+**NOTE**: No *only* purpose of the tag in the _MaxScale-Documentation_ repository is to make it easy to later figure out what _in-between releases_ modifications have been made.
+
+At this point, the maintainer of the MariaDB _Knowledge Base_ should be asked to update the _Knowledge Base_ MaxScale documentation from `git@github.com:mariadb-corporation/MaxScale-Documentation.git` using the branch _release-1.X.Y_.
+
+**NOTE**: The KB documentation is taken using the branch _release-1.X.Y_ and **not** the tag _1.X.Y_.
 
 ### Between Releases
 
