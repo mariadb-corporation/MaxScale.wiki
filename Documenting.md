@@ -45,18 +45,18 @@ If a mistake that needs to be corrected is noticed in the documentation, that co
 
     $ git clone git@github.com:mariadb-corporation/MaxScale-Documentation.git
     $ cd MaxScale-Documentation
-    $ git checkout release-1.4.0
+    $ git checkout release-1.X.Y
     $ # Edit and fix the mistake.
-    $ git push origin release-1.4.0
+    $ git push origin release-1.X.Y
 
-At this point, the maintainer of the MariaDB _Knowledge Base_ should be asked to update the _Knowledge Base_ MaxScale documentation using the same branch he previously used, that is, _release-1.4.0_. 
+At this point, the maintainer of the MariaDB _Knowledge Base_ should be asked to update the _Knowledge Base_ MaxScale documentation using the same branch he previously used, that is, _release-1.X.Y_. 
 
 The changes made in _MaxScale-Documentation_ should now be pulled to the development branch in the _MaxScale_ repository. That ensures that the corrections are included in the documentation of the next release of MaxScale.
 
     $ cd MaxScale
     $ git checkout develop
     $ git subtree pull -P Documentation \
-    git@github.com:mariadb-corporation/MaxScale-Documentation.git release-1.4.0
+    git@github.com:mariadb-corporation/MaxScale-Documentation.git release-1.X.Y
 
 ### Why a Tag in _MaxScale_ and a Branch in _MaxScale-Documentation_
 
