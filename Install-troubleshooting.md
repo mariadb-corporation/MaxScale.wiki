@@ -42,8 +42,8 @@ From 1.4.0 onwards, the following query is used.
 SELECT DISTINCT
     user.user AS user,
     user.host AS host,
-    user.%s AS password,
-    concat(user.user,user.host,user.%s,
+    user.password AS password,
+    concat(user.user,user.host,user.password,
       IF((user.Select_priv+0)||find_in_set('Select',Coalesce(tp.Table_priv,0)),'Y','N') ,
       COALESCE( db.db,tp.db, '')) AS userdata,
     user.Select_priv AS anydb,
