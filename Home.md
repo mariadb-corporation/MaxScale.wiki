@@ -26,7 +26,7 @@ Send email to maxscale@googlegroups.com or use the forum interface
 
 ## Bugs
 
-Bugs can be reported in the MariaDB Corporation bugs database https://mariadb.atlassian.net/projects/MXS/issues
+Bugs can be reported in the MariaDB Corporation bugs database https://jira.mariadb.org/projects/MXS/issues
 
 ## Branches and Tags
 
