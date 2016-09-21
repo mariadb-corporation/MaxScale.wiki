@@ -30,10 +30,6 @@ Bugs can be reported in the MariaDB Corporation bugs database https://jira.maria
 
 ## Branches and Tags
 
-* Each release is tagged with a tag like _X.Y.Z_.
-* The branch `master` points to the latest release. **No** development takes place in that branch.
-* All new development takes place in the branch `develop`.
-
 Please see [here](https://github.com/mariadb-corporation/MaxScale/wiki/Branches-and-Tags) how branches and tags are used in the MaxScale development.
 
 ## Building MaxScale
