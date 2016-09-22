@@ -36,10 +36,10 @@ For instance:
 ### Example
 
 When MariaDB MaxScale 2.0.0 Beta had been released there were the following:
-   * Branches `2.0.0`, `2.0` and 'develop'.
+   * Branches `2.0.0`, `2.0` and `develop`.
    * Tag `maxscale-2.0.0`.
 
-Initially, branches `2.0.0`, `2.0` and tag `maxscale-2.0.0` referred to the very same commit. `develop` contains everything in `2.0.0` and in addition features developed or being developed for `2.1.0`.
+Initially, branches `2.0.0`, `2.0` and tag `maxscale-2.0.0` referred to the very same commit. `develop` contains everything in `2.0.0` and, in addition, features developed or being developed for `2.1.0`.
 
 The development for `2.0.1` is made in the branch `2.0` from which `2.0.1` is created when the development is about to be finished. The `2.1` development continues in `develop`.
 
@@ -47,4 +47,4 @@ When MariaDB MaxScale 2.0.1 GA have been released there will be the following:
    * Branches `2.0.0`, `2.0.1`, `2.0` and `develop`.
    * Tags `maxscale-2.0.0` and `maxscale-2.0.1`.
 
-Branch `2.0.0` and tag `maxscale-2.0.0` will still refer to the same commit (provided no pure documentation updates have been made to the branch `2.0.0`), and branches `2.0.1` and `2.0` and tag `maxscale-2.0.1` will refer to the same commit. `develop` will contain everything in `2.0.1`and in addition features developed or being developed for `2.1.0`.
+Branch `2.0.0` and tag `maxscale-2.0.0` will still refer to the same commit (provided no pure documentation updates have been made to the branch `2.0.0`), and branches `2.0.1` and `2.0` and tag `maxscale-2.0.1` will refer to the same commit. `develop` will contain everything in `2.0.1`and in, addition, features developed or being developed for `2.1.0`.
