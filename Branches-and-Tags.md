@@ -20,7 +20,7 @@ For instance:
 ### `x.y.z` branches.
    * When a release is about to be ready, a branch `x.y.z`, where the release will be finalized, is created.
    * When the release has been made, that is, the tag `maxscale-x.y.z` has been created, the branch is retained. However, after the release has been made **only documentation updates may be made in that branch**.
-   * When the release is ready and when any documentation modifications are made to it, the branch `x.y.z` is merged to `x.y`.
+   * When the release is ready and when any documentation modifications are made to it, the branch `x.y.z` is merged to `x.y` (or `x.y` is created from it).
 
 ### `x.y` branches
 
@@ -30,7 +30,8 @@ For instance:
 ### The `develop` branch
 
    * The `develop` branch is where the next `x.y+1.0` release is being developed.
-   * When the release is about to become ready, the branch `x.y.z` is created and the finishing steps are made there.
+   * When the release is about to become ready, the branch `x.y+1.z` is created and the finishing steps are made there.
+   * Following the steps of `x.y.z` branches above, eventually the branch `x.y+1` will be created from `x.y+1.z`.
 
 ### Example
 
