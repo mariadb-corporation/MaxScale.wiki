@@ -5,3 +5,9 @@
 **THE FOLLOWING IS WIP**
 
 # Branches and Tags
+
+## Tags
+
+Each release _x.y.z_ is tagged with the tag `maxscale-x.y.z`.
+
+## Branches
