@@ -30,7 +30,7 @@ For instance:
 ### The `develop` branch
 
    * The `develop` branch is where the next `x.y+1.0` release is being developed.
-   * When the release is about to become ready, the branch `x.y+1.z` is created and the finishing steps are made there.
+   * When the release is about to become ready, the branch `x.y+1.0` is created and the finishing steps are made there.
    * Following the steps of `x.y.z` branches above, eventually the branch `x.y+1` will be created from `x.y+1.z`.
 
 ### Example
