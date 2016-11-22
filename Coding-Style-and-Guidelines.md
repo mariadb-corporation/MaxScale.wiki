@@ -2,6 +2,16 @@ The purpose of a coding style and accompanying guidelines is to make the reading
 
 ## Coding Style
 
+### Formatting - TL;DR
+
+MaxScale comes with a Astyle configuration file used to format the source code. To use it, run the following in the source root.
+
+```
+astyle --options=astylerc <path to source>
+```
+
+This will format the source file according to the MaxScale coding style.
+
 ### Consistency
 
 * Be consistent.
