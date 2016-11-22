@@ -4,7 +4,7 @@ The purpose of a coding style and accompanying guidelines is to make the reading
 
 ### TL;DR
 
-MaxScale comes with a Astyle configuration file used to format the source code. To use it, run the following in the source root.
+MaxScale comes with a [Astyle](http://astyle.sourceforge.net/) configuration file used to format the source code. To use it, run the following in the source root.
 
 ```
 astyle --options=astylerc <path to source>
