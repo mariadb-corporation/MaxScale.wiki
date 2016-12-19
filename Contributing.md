@@ -13,4 +13,4 @@ When you do a pull request you should get the following comment about contributi
 
 * Please ensure that your pull-request has been made against the _develop_ branch.
 
-* Please ensure that your code follows our [Coding Style](https://github.com/mariadb-corporation/MaxScale/wiki/Coding-Style-and-Guidelines). Currently, small parts of the code do not follow the style, but we are moving in that direction and new code should follow it (unless it is a minor change, in which case it is better to follow whatever style has been used).
+* Please ensure that your code follows our [Coding Style](https://github.com/mariadb-corporation/MaxScale/wiki/Coding-Style-and-Guidelines). All new code should be formatted with the [Astyle configuration](https://github.com/mariadb-corporation/MaxScale/wiki/Coding-Style-and-Guidelines#tldr) provided with the MaxScale source code.
