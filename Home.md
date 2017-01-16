@@ -14,7 +14,7 @@ Pre-built packages can be downloaded [here](https://mariadb.com/resources/downlo
 
 ## Using and Configuring Maxscale
 
-Please refer to the [documentation](https://github.com/mariadb-corporation/MaxScale/blob/master/Documentation/Documentation-Contents.md). 
+Please refer to the [documentation](https://github.com/mariadb-corporation/MaxScale/blob/2.0/Documentation/Documentation-Contents.md). 
 
 **NOTE** The documentation is versioned, so please ensure that you are looking at the right version. The branch `master` is usually fine if you have downloaded the most recent version of Maxscale.
 
