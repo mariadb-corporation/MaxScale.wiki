@@ -136,6 +136,11 @@ This will format the source file according to the MaxScale coding style.
         class ...
         
         }
+        ...
+        namespace xyz_filter
+        {
+        ...
+        }
 
   Note that symbols within a namespace are not indented. Note also that the namespace `maxscale` can only be used by classes belonging to the _MaxScale_ core. An exception is when a template in the _MaxScale_ namespace is specialized for a non MaxScale core class.
 
