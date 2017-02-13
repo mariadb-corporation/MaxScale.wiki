@@ -128,10 +128,38 @@ This will format the source file according to the MaxScale coding style.
 
 * namespaces
 
-Namespaces are 
+  Small caps and words separated by underscores
+
+        namespace maxscale
+        {
+
+        class ...
+        ...
+        }
+
+  Note that symbols within a namespace are not indented.
+
 * classes
 
+  To distinguish them from _pain-old-data_, aka structs, class names use camel-case.
 
+        class MyClass
+        {
+            ...
+        };
+
+* member variables
+
+  Member variables are prefixed with `m_` and static member variables are prefixed with `s_`.
+
+        class MyClass
+        {
+        private:
+            int m_size;
+            static int s_max_size;
+        };
+
+  In general, a class should have no public member variables but all access should be via public functions than can be inline.
 
 ## Guidelines
 
