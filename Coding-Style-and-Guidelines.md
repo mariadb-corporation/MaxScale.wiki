@@ -2,7 +2,7 @@ The purpose of a coding style and accompanying guidelines is to make the reading
 
 ## Coding Style
 
-### TL;DR
+### astyle
 
 MaxScale comes with a [Astyle](http://astyle.sourceforge.net/) configuration file used to format the source code. To use it, run the following in the source root.
 
@@ -124,6 +124,14 @@ This will format the source file according to the MaxScale coding style.
 
     that are _camelCase_.
         
+### C++
+
+* namespaces
+
+Namespaces are 
+* classes
+
+
 
 ## Guidelines
 
