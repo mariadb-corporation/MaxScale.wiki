@@ -174,12 +174,13 @@ This will format the source file according to the MaxScale coding style.
       shared_ptr<NiftyBuffer> sBuffer;  // s, for smart pointers
       unsigned nItems;                  // n, when a variable denotes a count.
 
-  Note that there is no underscore between the prefix and the actual variable name, and that the character following the prefix is in large caps.
+  Note that there is no underscore between the prefix and the actual variable name, and that the character following the prefix is in large caps. Note also that the prefixes can be stacked.
 
       class SomeClass
       {
       private:
-          int* m_pSize;
+          int* m_pIndex;
+          int** m_ppIndex;
           shared_ptr<SomeClass> m_sNext;
       };
 
