@@ -124,7 +124,7 @@ This will format the source file according to the MaxScale coding style.
 
     that are _camelCase_.
         
-### C++
+### C++ naming
 
 * namespaces
 
@@ -141,9 +141,9 @@ This will format the source file according to the MaxScale coding style.
 
 * classes
 
-  To distinguish them from _pain-old-data_, aka structs, class names use camel-case.
+  To distinguish them from _plain-old-data_, aka structs, class names use camel-case.
 
-        class MyClass
+        class CacheFilterSession
         {
             ...
         };
@@ -154,12 +154,30 @@ This will format the source file according to the MaxScale coding style.
 
         class MyClass
         {
+            ...
         private:
             int m_size;
             static int s_max_size;
         };
 
   In general, a class should have no public member variables but all access should be via public functions than can be inline.
+
+* variable prefixes
+
+  The following prefixes are "standardized" and can be used when applied consistently:
+
+      int *pAge;                        // p, for pointers.
+      shared_ptr<NiftyBuffer> sBuffer;  // s, for smart pointers
+      unsigned nItems;                  // n, when a variable denotes a count.
+
+  Note that there is no underscore between the prefix and the actual variable name, and that the character following the prefix is in large caps.
+
+      class SomeClass
+      {
+      private:
+          int* m_pSize;
+          shared_ptr<SomeClass> m_sNext;
+      };
 
 ## Guidelines
 
