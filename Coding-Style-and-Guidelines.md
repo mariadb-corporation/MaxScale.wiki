@@ -164,7 +164,7 @@ This will format the source file according to the MaxScale coding style.
             static int s_max_size;
         };
 
-  In general, a class should have no public member variables but all access should be via public functions than can be inline.
+  In general, a class should have no public member variables but all access should be via public functions that can be inline.
 
 * variable prefixes
 
