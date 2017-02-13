@@ -134,10 +134,10 @@ This will format the source file according to the MaxScale coding style.
         {
 
         class ...
-        ...
+        
         }
 
-  Note that symbols within a namespace are not indented.
+  Note that symbols within a namespace are not indented. Note also that the namespace `maxscale` can only be used by classes belonging to the _MaxScale_ core. An exception is when a template in the _MaxScale_ namespace is specialized for a non MaxScale core class.
 
 * classes
 
@@ -145,8 +145,12 @@ This will format the source file according to the MaxScale coding style.
 
         class CacheFilterSession
         {
+        public:
+            int some_member_function();
             ...
         };
+
+  Note that the naming of member functions follows the same conventions as the naming of free functions, that is, snake-case is used.
 
 * member variables
 
