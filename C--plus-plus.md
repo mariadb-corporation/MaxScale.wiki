@@ -16,7 +16,7 @@ The corollary of that is that the reserving of some resources can fail, then the
         static Heavy* create(...)
         {
            Heavy* pThis = NULL;
-           auto_ptr<Resource>*sResource(...);
+           auto_ptr<Resource> sResource(...);
            if (sResource.get())
            {
                pThis = new Heavy(sResource);
