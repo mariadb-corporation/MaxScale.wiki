@@ -41,6 +41,8 @@ Note that although MaxScale code itself must not throw exceptions, the runtime-l
 
 Even though MaxScale code itself must not throw exceptions, new C++ code should be exception safe. That is, the code should be written so that even if an exception occurs, all resources are freed appropriately and MaxScale can continue to run. _Guard_ objects should be used for ensuring the release of resources in preference of `try-catch` blocks.
 
+In practice, since MaxScale consists of a large C-code base, it is a long term goal to make all of MaxScale exception safe.
+
 ### Exceptions must **not** be allowed to pass module boundaries.
 
 Under no circumstances must exceptions be allowed to cross module boundaries. That is handled automatically if the templates `maxscale::Filter` and `maxscale::Router` are used.
