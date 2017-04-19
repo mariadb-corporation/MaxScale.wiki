@@ -44,3 +44,5 @@ Even though MaxScale code itself must not throw exceptions, new C++ code should 
 ### Exceptions must **not** be allowed to pass module boundaries.
 
 Under no circumstances must exceptions be allowed to cross module boundaries. That is handled automatically if the templates `maxscale::Filter` and `maxscale::Router` are used.
+
+## Guidelines
