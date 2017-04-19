@@ -30,6 +30,9 @@ The corollary of that is that the reserving of some resources can fail, then it 
             : m_sResource(sResource)
         {
         }
+
+    private:
+        auto_ptr<Resource> m_sResource;
     };
 
 Note that although MaxScale code itself must not throw exceptions, the runtime-library may do so (e.g. `new` if the allocation fails).
