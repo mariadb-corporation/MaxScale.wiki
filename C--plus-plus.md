@@ -8,7 +8,7 @@ That is what is available on all platforms officially supported by MaxScale.
 
 ### MaxScale code must not throw exceptions.
 
-The corollary of that is that the reserving of some resources can fail, then it cannot be done in the constructor. In practice that means that if the creation of an object may fail, then there must be a separate `create`-function that reserves the resources and once reserved, creates the object or returns NULL if the creation fails.
+The corollary of that is that the reserving of some resources can fail, then the reserving cannot be done in the constructor. In practice that means that there must be a separate `create`-function that reserves the resources and once reserved, creates the object or returns NULL, or the equivalent, if the creation fails.
 
     class Heavy
     {
