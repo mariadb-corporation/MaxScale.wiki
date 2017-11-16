@@ -24,21 +24,6 @@ _\- /usr/local/sbin/MaxScale/lib_
 For all authentication erros, executing the following query will show what MaxScale sees and could help you understand if some grants are missing.
 
 ```
-SELECT
-    user.user AS user,
-    user.host AS host,
-    user.password AS password,
-    concat(user.user,user.host,user.password,user.Select_priv,IFNULL(db,'')) AS userdata,
-    user.Select_priv AS anydb,
-    db.db AS db
-    FROM mysql.user LEFT JOIN mysql.db
-    ON user.user=db.user AND user.host=db.host
-    WHERE user.user IS NOT NULL;
-```
-
-From 1.4.0 onwards, the following query is used.
-
-```
 SELECT DISTINCT
     user.user AS user,
     user.host AS host,
@@ -53,6 +38,21 @@ SELECT DISTINCT
     mysql.db ON user.user=db.user AND user.host=db.host LEFT JOIN
     mysql.tables_priv tp ON user.user=tp.user AND user.host=tp.host
     WHERE user.user IS NOT NULL AND user.user <> ''"
+```
+
+Before 1.4.0, the following query was used.
+
+```
+SELECT
+    user.user AS user,
+    user.host AS host,
+    user.password AS password,
+    concat(user.user,user.host,user.password,user.Select_priv,IFNULL(db,'')) AS userdata,
+    user.Select_priv AS anydb,
+    db.db AS db
+    FROM mysql.user LEFT JOIN mysql.db
+    ON user.user=db.user AND user.host=db.host
+    WHERE user.user IS NOT NULL;
 ```
 
 IF you are suspecting some users are lacking permissions, execute the following and check that the right grants are given.
