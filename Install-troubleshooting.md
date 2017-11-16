@@ -16,7 +16,7 @@ SELECT DISTINCT
     mysql.user LEFT JOIN
     mysql.db ON user.user=db.user AND user.host=db.host LEFT JOIN
     mysql.tables_priv tp ON user.user=tp.user AND user.host=tp.host
-    WHERE user.user IS NOT NULL AND user.user <> ''"
+    WHERE user.user IS NOT NULL AND user.user <> '';
 ```
 
 Before 1.4.0, the following query was used.
