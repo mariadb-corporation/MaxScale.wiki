@@ -2,6 +2,19 @@
 
 For all authentication erros, executing the following query will show what MaxScale sees and could help you understand if some grants are missing.
 
+## MaxScale 2.1 and newer
+```
+SELECT u.user, u.host, d.db, u.select_priv, u.password
+    FROM mysql.user AS u LEFT JOIN mysql.db AS d
+    ON (u.user = d.user AND u.host = d.host)
+    UNION
+    SELECT u.user, u.host, t.db, u.select_priv, u.password
+    FROM mysql.user AS u LEFT JOIN mysql.tables_priv AS t
+    ON (u.user = t.user AND u.host = t.host);
+```
+
+## MaxScale 2.0 and 1.4
+
 ```
 SELECT DISTINCT
     user.user AS user,
@@ -19,7 +32,7 @@ SELECT DISTINCT
     WHERE user.user IS NOT NULL AND user.user <> '';
 ```
 
-Before 1.4.0, the following query was used.
+## Pre-1.4.0
 
 ```
 SELECT
