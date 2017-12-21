@@ -7,8 +7,8 @@ For all authentication erros, executing the following query will show what MaxSc
 SELECT u.user, u.host, d.db, u.select_priv, u.password
     FROM mysql.user AS u LEFT JOIN mysql.db AS d
     ON (u.user = d.user AND u.host = d.host)
-    UNION
-    SELECT u.user, u.host, t.db, u.select_priv, u.password
+UNION
+SELECT u.user, u.host, t.db, u.select_priv, u.password
     FROM mysql.user AS u LEFT JOIN mysql.tables_priv AS t
     ON (u.user = t.user AND u.host = t.host);
 ```
