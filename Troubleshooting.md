@@ -1,3 +1,5 @@
+**Note:** The up-to-date version of this article can be found in [MariaDB Knowledge Base](https://mariadb.com/kb/en/mariadb-enterprise/maxscale-troubleshooting/).
+
 # Authentication errors
 
 For all authentication erros, executing the following query will show what MaxScale sees and could help you understand if some grants are missing.
