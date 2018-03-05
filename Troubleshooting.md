@@ -85,3 +85,9 @@ Edit the values in `/etc/security/limits.conf`.
 ### Systemd
 
 Add `LimitNOFILE=<number of files>` under the `[Service]` section in `/usr/lib/systemd/system/maxscale.service`
+
+## error : [binlogrouter] Could not post '' message to main worker and Master connection state is Unconnected
+
+While having multiple binlog routers like > 20, it takes time to load all settings including user data and default value of TimeoutStartSec is 120. So you might see above error and behavior that listeners will not start initially which can be start with "START SLAVE" after startup. 
+
+In this case, need to increase the value of TimeoutStartSec from 120 to 240/360 and it should work. 
