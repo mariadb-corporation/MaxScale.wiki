@@ -6,6 +6,8 @@ From 2.2 onwards MaxScale will be built as C++. That does not mean that MaxScale
 
 That is what is available on all platforms officially supported by MaxScale.
 
+Please check https://gcc.gnu.org/gcc-4.4/cxx0x_status.html what C++ features are available.
+
 ### MaxScale code must not throw exceptions.
 
 The corollary of that is that the reserving of some resources can fail, then the reserving cannot be done in the constructor. In practice that means that there must be a separate `create`-function that reserves the resources and once reserved, creates the object or returns NULL, or the equivalent, if the creation fails.
