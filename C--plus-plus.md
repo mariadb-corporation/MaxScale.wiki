@@ -6,7 +6,7 @@ From 2.2 onwards MaxScale will be built as C++. That does not mean that MaxScale
 
 That is what is available on all platforms officially supported by MaxScale.
 
-MaxScale is built and packaged for CentOS6 whose GCC is version 4.4. Please check from https://gcc.gnu.org/gcc-4.4/cxx0x_status.html what C++ features are available.
+The oldest OS that MaxScale is built and packaged for is CentOS 6 (whose GCC is version 4.4). This means that _some_ C++11 features are supported but not all. Please check (this list of implemented features)[https://gcc.gnu.org/gcc-4.4/cxx0x_status.html] to see what C++11 features are available in GCC 4.4 before taking them into use.
 
 ### MaxScale code must not throw exceptions.
 
