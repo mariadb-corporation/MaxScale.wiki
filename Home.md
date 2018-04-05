@@ -14,9 +14,9 @@ Pre-built packages can be downloaded [here](https://mariadb.com/resources/downlo
 
 ## Using and Configuring Maxscale
 
-Please refer to the [documentation](https://github.com/mariadb-corporation/MaxScale/blob/2.0/Documentation/Documentation-Contents.md). 
+Please refer to the [documentation](https://github.com/mariadb-corporation/MaxScale/blob/2.2/Documentation/Documentation-Contents.md). 
 
-**NOTE** The documentation is versioned, so please ensure that you are looking at the right version. The branch `master` is usually fine if you have downloaded the most recent version of Maxscale.
+**NOTE** The documentation is versioned, so please ensure that you are looking at the right version.
 
 ## Communication
 
@@ -26,7 +26,7 @@ Send email to maxscale@googlegroups.com or use the forum interface
 
 ## Bugs
 
-Bugs can be reported in the MariaDB Corporation bugs database https://jira.mariadb.org/projects/MXS/issues
+Bugs can be reported in the MariaDB Corporation Jira: https://jira.mariadb.org/projects/MXS/issues
 
 ## Branches and Tags
 
@@ -34,7 +34,7 @@ Please see [here](https://github.com/mariadb-corporation/MaxScale/wiki/Branches-
 
 ## Building MaxScale
 
-Please refer to [Building MaxScale from Source Code](https://github.com/mariadb-corporation/MaxScale/blob/master/Documentation/Getting-Started/Building-MaxScale-from-Source-Code.md).
+Please refer to [Building MaxScale from Source Code](https://github.com/mariadb-corporation/MaxScale/blob/2.2/Documentation/Getting-Started/Building-MaxScale-from-Source-Code.md).
 
 ## Contributing
 
