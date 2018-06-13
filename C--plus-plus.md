@@ -2,7 +2,11 @@ From 2.2 onwards MaxScale will be built as C++. That does not mean that MaxScale
 
 ## General Rules
 
-### MaxScale explicitly compiled with `-std=c++0x`
+### MaxScale 2.3 explicitly compiled with `-std=c++11`
+
+On Centos 6, MaxScale 2.3 is compiled using the `devtoolset-4-gcc-c++` package. This enables the use of GCC 5.3 and full C++11 compatibility.
+
+### MaxScale 2.2 explicitly compiled with `-std=c++0x`
 
 That is what is available on all platforms officially supported by MaxScale.
 
