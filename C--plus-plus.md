@@ -25,7 +25,7 @@ The corollary of that is that the reserving of some resources can fail, then the
            auto_ptr<Resource> sResource(...);
            if (sResource.get())
            {
-               pThis = new Heavy(sResource);
+               pThis = new (std::nothrow) Heavy(sResource);
            }
 
            return pThis;
