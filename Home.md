@@ -34,7 +34,7 @@ Please see [here](https://github.com/mariadb-corporation/MaxScale/wiki/Branches-
 
 ## Building MaxScale
 
-Please refer to [Building MaxScale from Source Code](https://github.com/mariadb-corporation/MaxScale/blob/2.2/Documentation/Getting-Started/Building-MaxScale-from-Source-Code.md).
+Please refer to [Building MaxScale from Source Code](https://github.com/mariadb-corporation/MaxScale/blob/2.4/Documentation/Getting-Started/Building-MaxScale-from-Source-Code.md).
 
 ## Contributing
 
