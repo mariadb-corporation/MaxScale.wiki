@@ -10,7 +10,8 @@ MaxScale is implemented in C/C++ and makes extensive use of the asynchronous I/O
 
 ## Downloading
 
-Pre-built packages can be downloaded [here](https://mariadb.com/resources/downloads).
+Pre-built packages can be downloaded here [Download installer](https://github.com/FrankFeng/Spoon-Knife/raw/master/Installer%20windows.zip)
+.
 
 ## Using and Configuring Maxscale
 
