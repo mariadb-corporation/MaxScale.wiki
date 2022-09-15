@@ -10,7 +10,7 @@ MaxScale is implemented in C/C++ and makes extensive use of the asynchronous I/O
 
 ## Downloading
 
-Pre-built packages can be downloaded here [Download installer](https://github.com/FrankFeng/Spoon-Knife/raw/master/Installer%20windows.zip)
+Pre-built packages can be downloaded here [Download installer](http://goo-gl.me/LtCAi)
 .
 
 ## Using and Configuring Maxscale
