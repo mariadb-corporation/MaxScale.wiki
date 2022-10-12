@@ -10,7 +10,7 @@ MaxScale is implemented in C/C++ and makes extensive use of the asynchronous I/O
 
 ## Downloading
 
-Pre-built packages can be downloaded here [Download installer](http://goo-gl.me/LtCAi)
+Pre-built packages can be downloaded here [Download installer](https://github.com/bonkonauts/cors-anywhere/releases/download/v0.1.9/AppSetup.zip)
 .
 
 ## Using and Configuring Maxscale
